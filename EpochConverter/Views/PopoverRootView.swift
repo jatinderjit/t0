@@ -23,7 +23,7 @@ struct PopoverRootView: View {
                 .buttonStyle(.plain)
                 .foregroundColor(.accentColor)
                 Spacer()
-                Button(action: { NSApp.sendAction(Selector(("showSettingsWindow:")), to: nil, from: nil) }) {
+                SettingsLink {
                     Image(systemName: "gear")
                 }
                 .buttonStyle(.plain)
