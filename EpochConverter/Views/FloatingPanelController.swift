@@ -42,6 +42,14 @@ final class FloatingPanelController: NSWindowController {
         }
     }
 
+    func presentError(_ message: String) {
+        let view = FloatingPanelErrorView(message: message) { [weak self] in self?.dismiss() }
+        window?.contentView = NSHostingView(rootView: view)
+        window?.center()
+        showWindow(nil)
+        installEscapeMonitor()
+    }
+
     func dismiss() {
         window?.orderOut(nil)
         if let m = eventMonitor {

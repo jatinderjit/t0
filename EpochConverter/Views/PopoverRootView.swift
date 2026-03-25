@@ -1,6 +1,8 @@
 import SwiftUI
 
 struct PopoverRootView: View {
+    @StateObject private var vm = ConversionViewModel()
+
     var body: some View {
         VStack(spacing: 0) {
             LiveClockView()
@@ -8,7 +10,7 @@ struct PopoverRootView: View {
 
             Divider()
 
-            ConverterFormView()
+            ConverterFormView(vm: vm)
                 .padding(12)
 
             Divider()
@@ -16,7 +18,7 @@ struct PopoverRootView: View {
             // Toolbar row
             HStack {
                 Button("Now") {
-                    // TODO: wire to ConverterFormView vm
+                    vm.setNow()
                 }
                 .buttonStyle(.plain)
                 .foregroundColor(.accentColor)

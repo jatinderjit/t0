@@ -1,7 +1,59 @@
 import AppKit
+import SwiftUI
 
 final class AppDelegate: NSObject, NSApplicationDelegate {
+    private var statusItem: NSStatusItem!
+    private var popover: NSPopover!
+    private let hotKeyManager = HotKeyManager()
+
     func applicationDidFinishLaunching(_ notification: Notification) {
-        // TODO: Phase 3
+        // Status item
+        statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
+        if let button = statusItem.button {
+            button.image = NSImage(systemSymbolName: "clock.arrow.2.circlepath",
+                                   accessibilityDescription: "Epoch Converter")
+            button.image?.isTemplate = true
+            button.action = #selector(togglePopover(_:))
+            button.target = self
+        }
+
+        // Popover
+        popover = NSPopover()
+        popover.contentSize = NSSize(width: 320, height: 420)
+        popover.behavior = .transient
+        popover.contentViewController = NSHostingController(rootView: PopoverRootView())
+
+        // Hotkey
+        let prefs = UserPreferences.shared
+        hotKeyManager.onActivate = { [weak self] in
+            DispatchQueue.main.async { self?.handleHotKey() }
+        }
+        hotKeyManager.register(
+            keyCode: UInt32(prefs.hotKeyCode),
+            modifiers: UInt32(prefs.hotKeyModifiers)
+        )
+    }
+
+    @objc private func togglePopover(_ sender: NSStatusBarButton) {
+        if popover.isShown {
+            popover.performClose(nil)
+        } else {
+            guard let button = statusItem.button else { return }
+            popover.show(relativeTo: button.bounds, of: button, preferredEdge: .minY)
+            popover.contentViewController?.view.window?.makeKey()
+        }
+    }
+
+    private func handleHotKey() {
+        guard let str = ClipboardReader.readString() else {
+            FloatingPanelController.shared.presentError("Clipboard is empty")
+            return
+        }
+        switch ConversionEngine.parse(str) {
+        case .success(let result):
+            FloatingPanelController.shared.present(with: result)
+        case .failure(let message):
+            FloatingPanelController.shared.presentError(message)
+        }
     }
 }
