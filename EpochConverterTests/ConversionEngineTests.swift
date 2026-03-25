@@ -66,8 +66,8 @@ final class ConversionEngineTests: XCTestCase {
     func testParseInvalidString() {
         let result = ConversionEngine.parse("not-a-date")
         switch result {
-        case .failure(let msg):
-            XCTAssertFalse(msg.isEmpty)
+        case .failure(let err):
+            XCTAssertFalse(err.message.isEmpty)
         case .success:
             XCTFail("Expected failure for 'not-a-date'")
         }
@@ -76,8 +76,8 @@ final class ConversionEngineTests: XCTestCase {
     func testParseEmptyString() {
         let result = ConversionEngine.parse("")
         switch result {
-        case .failure(let msg):
-            XCTAssertFalse(msg.isEmpty)
+        case .failure(let err):
+            XCTAssertFalse(err.message.isEmpty)
         case .success:
             XCTFail("Expected failure for empty string")
         }
@@ -86,8 +86,8 @@ final class ConversionEngineTests: XCTestCase {
     func testParseWhitespaceOnly() {
         let result = ConversionEngine.parse("   ")
         switch result {
-        case .failure(let msg):
-            XCTAssertFalse(msg.isEmpty)
+        case .failure(let err):
+            XCTAssertFalse(err.message.isEmpty)
         case .success:
             XCTFail("Expected failure for whitespace-only string")
         }

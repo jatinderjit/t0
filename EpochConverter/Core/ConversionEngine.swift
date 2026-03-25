@@ -1,5 +1,10 @@
 import Foundation
 
+struct ConversionError: Error, LocalizedError {
+    let message: String
+    var errorDescription: String? { message }
+}
+
 struct ConversionEngine {
     static let epochMillisecondsThreshold: Double = 10_000_000_000
 
@@ -18,9 +23,9 @@ struct ConversionEngine {
         return f
     }()
 
-    static func parse(_ input: String) -> Result<ConversionResult, String> {
+    static func parse(_ input: String) -> Result<ConversionResult, ConversionError> {
         let trimmed = input.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !trimmed.isEmpty else { return .failure("Empty input") }
+        guard !trimmed.isEmpty else { return .failure(ConversionError(message: "Empty input")) }
 
         // Try numeric epoch first
         if let value = Double(trimmed) {
@@ -45,7 +50,7 @@ struct ConversionEngine {
             }
         }
 
-        return .failure("Could not parse \"\(trimmed)\" as epoch or ISO 8601 date")
+        return .failure(ConversionError(message: "Could not parse \"\(trimmed)\" as epoch or ISO 8601 date"))
     }
 
     static func currentResult() -> ConversionResult {

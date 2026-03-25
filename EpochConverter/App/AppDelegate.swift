@@ -52,8 +52,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         switch ConversionEngine.parse(str) {
         case .success(let result):
             FloatingPanelController.shared.present(with: result)
-        case .failure(let message):
-            FloatingPanelController.shared.presentError(message)
+        case .failure(let err):
+            FloatingPanelController.shared.presentError(err.message)
         }
     }
 }
