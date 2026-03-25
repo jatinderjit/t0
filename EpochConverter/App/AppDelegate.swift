@@ -1,10 +1,12 @@
 import AppKit
+import Combine
 import SwiftUI
 
 final class AppDelegate: NSObject, NSApplicationDelegate {
     private var statusItem: NSStatusItem!
     private var popover: NSPopover!
     private let hotKeyManager = HotKeyManager()
+    private var prefsSubscription: AnyCancellable?
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         // Status item
@@ -32,6 +34,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             keyCode: UInt32(prefs.hotKeyCode),
             modifiers: UInt32(prefs.hotKeyModifiers)
         )
+
+        prefsSubscription = prefs.$hotKeyCode
+            .combineLatest(prefs.$hotKeyModifiers)
+            .dropFirst()
+            .receive(on: DispatchQueue.main)
+            .sink { [weak self] code, mods in
+                self?.hotKeyManager.register(keyCode: UInt32(code), modifiers: UInt32(mods))
+            }
     }
 
     @objc private func togglePopover(_ sender: NSStatusBarButton) {
