@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct EpochConverterApp: App {
+struct T0App: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
 
     var body: some Scene {

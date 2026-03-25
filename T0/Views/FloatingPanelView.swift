@@ -7,7 +7,7 @@ struct FloatingPanelErrorView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             HStack {
-                Text("Epoch Converter")
+                Text("T0")
                     .font(.headline)
                 Spacer()
                 Button(action: onDismiss) {
@@ -33,7 +33,7 @@ struct FloatingPanelView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             HStack {
-                Text("Epoch Converter")
+                Text("T0")
                     .font(.headline)
                 Spacer()
                 Button(action: onDismiss) {

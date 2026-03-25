@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		AA000001000000000000001A /* EpochConverterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000001B /* EpochConverterApp.swift */; };
+		AA000001000000000000001A /* T0App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000001B /* T0App.swift */; };
 		AA000002000000000000001A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000002000000000000001B /* AppDelegate.swift */; };
 		AA000003000000000000001A /* ConversionResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000003000000000000001B /* ConversionResult.swift */; };
 		AA000004000000000000001A /* ConversionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000004000000000000001B /* ConversionEngine.swift */; };
@@ -32,13 +32,13 @@
 			isa = PBXContainerItemProxy;
 			containerPortal = AA000030000000000000001A /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = AA000040000000000000001A /* EpochConverter */;
-			remoteInfo = EpochConverter;
+			remoteGlobalIDString = AA000040000000000000001A /* T0 */;
+			remoteInfo = T0;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		AA000001000000000000001B /* EpochConverterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpochConverterApp.swift; sourceTree = "<group>"; };
+		AA000001000000000000001B /* T0App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = T0App.swift; sourceTree = "<group>"; };
 		AA000002000000000000001B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		AA000003000000000000001B /* ConversionResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionResult.swift; sourceTree = "<group>"; };
 		AA000004000000000000001B /* ConversionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionEngine.swift; sourceTree = "<group>"; };
@@ -57,9 +57,9 @@
 		AA000011000000000000001B /* ConversionEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionEngineTests.swift; sourceTree = "<group>"; };
 		AA000014000000000000001B /* HotKeyRecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyRecorderView.swift; sourceTree = "<group>"; };
 		AA000012000000000000001B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		AA000013000000000000001B /* EpochConverter.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = EpochConverter.entitlements; sourceTree = "<group>"; };
-		AA000040000000000000001B /* EpochConverter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EpochConverter.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		AA000050000000000000001B /* EpochConverterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EpochConverterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000013000000000000001B /* T0.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = T0.entitlements; sourceTree = "<group>"; };
+		AA000040000000000000001B /* T0.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = T0.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000050000000000000001B /* T0Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = T0Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -83,13 +83,13 @@
 		AA000060000000000000001A /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AA000040000000000000001B /* EpochConverter.app */,
-				AA000050000000000000001B /* EpochConverterTests.xctest */,
+				AA000040000000000000001B /* T0.app */,
+				AA000050000000000000001B /* T0Tests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		AA000061000000000000001A /* EpochConverter */ = {
+		AA000061000000000000001A /* T0 */ = {
 			isa = PBXGroup;
 			children = (
 				AA000062000000000000001A /* App */,
@@ -99,15 +99,15 @@
 				AA000066000000000000001A /* HotKey */,
 				AA000010000000000000001B /* Assets.xcassets */,
 				AA000012000000000000001B /* Info.plist */,
-				AA000013000000000000001B /* EpochConverter.entitlements */,
+				AA000013000000000000001B /* T0.entitlements */,
 			);
-			path = EpochConverter;
+			path = T0;
 			sourceTree = "<group>";
 		};
 		AA000062000000000000001A /* App */ = {
 			isa = PBXGroup;
 			children = (
-				AA000001000000000000001B /* EpochConverterApp.swift */,
+				AA000001000000000000001B /* T0App.swift */,
 				AA000002000000000000001B /* AppDelegate.swift */,
 			);
 			path = App;
@@ -155,19 +155,19 @@
 			path = HotKey;
 			sourceTree = "<group>";
 		};
-		AA000067000000000000001A /* EpochConverterTests */ = {
+		AA000067000000000000001A /* T0Tests */ = {
 			isa = PBXGroup;
 			children = (
 				AA000011000000000000001B /* ConversionEngineTests.swift */,
 			);
-			path = EpochConverterTests;
+			path = T0Tests;
 			sourceTree = "<group>";
 		};
 		AA000070000000000000001A /* MainGroup */ = {
 			isa = PBXGroup;
 			children = (
-				AA000061000000000000001A /* EpochConverter */,
-				AA000067000000000000001A /* EpochConverterTests */,
+				AA000061000000000000001A /* T0 */,
+				AA000067000000000000001A /* T0Tests */,
 				AA000060000000000000001A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -175,9 +175,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		AA000040000000000000001A /* EpochConverter */ = {
+		AA000040000000000000001A /* T0 */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AA000080000000000000001A /* Build configuration list for PBXNativeTarget "EpochConverter" */;
+			buildConfigurationList = AA000080000000000000001A /* Build configuration list for PBXNativeTarget "T0" */;
 			buildPhases = (
 				AA000042000000000000001A /* Sources */,
 				AA000041000000000000001A /* Frameworks */,
@@ -187,14 +187,14 @@
 			);
 			dependencies = (
 			);
-			name = EpochConverter;
-			productName = EpochConverter;
-			productReference = AA000040000000000000001B /* EpochConverter.app */;
+			name = T0;
+			productName = T0;
+			productReference = AA000040000000000000001B /* T0.app */;
 			productType = "com.apple.product-type.application";
 		};
-		AA000050000000000000001A /* EpochConverterTests */ = {
+		AA000050000000000000001A /* T0Tests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AA000090000000000000001A /* Build configuration list for PBXNativeTarget "EpochConverterTests" */;
+			buildConfigurationList = AA000090000000000000001A /* Build configuration list for PBXNativeTarget "T0Tests" */;
 			buildPhases = (
 				AA000052000000000000001A /* Sources */,
 				AA000051000000000000001A /* Frameworks */,
@@ -204,9 +204,9 @@
 			dependencies = (
 				AA000053000000000000001A /* PBXTargetDependency */,
 			);
-			name = EpochConverterTests;
-			productName = EpochConverterTests;
-			productReference = AA000050000000000000001B /* EpochConverterTests.xctest */;
+			name = T0Tests;
+			productName = T0Tests;
+			productReference = AA000050000000000000001B /* T0Tests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
@@ -228,7 +228,7 @@
 					};
 				};
 			};
-			buildConfigurationList = AA000031000000000000001A /* Build configuration list for PBXProject "EpochConverter" */;
+			buildConfigurationList = AA000031000000000000001A /* Build configuration list for PBXProject "T0" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -241,8 +241,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				AA000040000000000000001A /* EpochConverter */,
-				AA000050000000000000001A /* EpochConverterTests */,
+				AA000040000000000000001A /* T0 */,
+				AA000050000000000000001A /* T0Tests */,
 			);
 		};
 /* End PBXProject section */
@@ -263,7 +263,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA000001000000000000001A /* EpochConverterApp.swift in Sources */,
+				AA000001000000000000001A /* T0App.swift in Sources */,
 				AA000002000000000000001A /* AppDelegate.swift in Sources */,
 				AA000003000000000000001A /* ConversionResult.swift in Sources */,
 				AA000004000000000000001A /* ConversionEngine.swift in Sources */,
@@ -295,7 +295,7 @@
 /* Begin PBXTargetDependency section */
 		AA000053000000000000001A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = AA000040000000000000001A /* EpochConverter */;
+			target = AA000040000000000000001A /* T0 */;
 			targetProxy = AA000020000000000000001A /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -419,7 +419,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = EpochConverter/EpochConverter.entitlements;
+				CODE_SIGN_ENTITLEMENTS = T0/T0.entitlements;
 				CODE_SIGN_IDENTITY = "";
 				CODE_SIGN_STYLE = Manual;
 				CODE_SIGNING_REQUIRED = NO;
@@ -427,10 +427,10 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_HARDENED_RUNTIME = NO;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = EpochConverter/Info.plist;
+				INFOPLIST_FILE = T0/Info.plist;
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.epochconverter.app;
+				PRODUCT_BUNDLE_IDENTIFIER = app.t0;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -443,7 +443,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = EpochConverter/EpochConverter.entitlements;
+				CODE_SIGN_ENTITLEMENTS = T0/T0.entitlements;
 				CODE_SIGN_IDENTITY = "";
 				CODE_SIGN_STYLE = Manual;
 				CODE_SIGNING_REQUIRED = NO;
@@ -451,10 +451,10 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_HARDENED_RUNTIME = NO;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = EpochConverter/Info.plist;
+				INFOPLIST_FILE = T0/Info.plist;
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.epochconverter.app;
+				PRODUCT_BUNDLE_IDENTIFIER = app.t0;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -473,12 +473,12 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.epochconverter.app.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = app.t0.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EpochConverter.app/Contents/MacOS/EpochConverter";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/T0.app/Contents/MacOS/T0";
 			};
 			name = Debug;
 		};
@@ -493,19 +493,19 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.epochconverter.app.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = app.t0.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EpochConverter.app/Contents/MacOS/EpochConverter";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/T0.app/Contents/MacOS/T0";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		AA000031000000000000001A /* Build configuration list for PBXProject "EpochConverter" */ = {
+		AA000031000000000000001A /* Build configuration list for PBXProject "T0" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AA000031000000000000011A /* Debug */,
@@ -514,7 +514,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AA000080000000000000001A /* Build configuration list for PBXNativeTarget "EpochConverter" */ = {
+		AA000080000000000000001A /* Build configuration list for PBXNativeTarget "T0" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AA000080000000000000011A /* Debug */,
@@ -523,7 +523,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AA000090000000000000001A /* Build configuration list for PBXNativeTarget "EpochConverterTests" */ = {
+		AA000090000000000000001A /* Build configuration list for PBXNativeTarget "T0Tests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AA000090000000000000011A /* Debug */,

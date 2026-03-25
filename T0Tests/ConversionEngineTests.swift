@@ -1,5 +1,5 @@
 import XCTest
-@testable import EpochConverter
+@testable import T0
 
 final class ConversionEngineTests: XCTestCase {
 

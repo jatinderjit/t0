@@ -13,7 +13,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         if let button = statusItem.button {
             button.image = NSImage(systemSymbolName: "clock.arrow.2.circlepath",
-                                   accessibilityDescription: "Epoch Converter")
+                                   accessibilityDescription: "T0")
             button.image?.isTemplate = true
             button.action = #selector(togglePopover(_:))
             button.target = self

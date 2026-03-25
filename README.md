@@ -1,4 +1,4 @@
-# EpochConverter
+# T0
 
 A native macOS menu bar utility for converting between Unix epoch timestamps and human-readable dates. A fast, local alternative to [epochconverter.com](https://www.epochconverter.com/).
 
@@ -14,7 +14,7 @@ Built with Swift + SwiftUI. Zero third-party dependencies. Minimal memory footpr
 - **UTC + local time**: both timezones shown for every conversion
 - **One-click copy** for every output value
 - **Paste-on-open**: opening the popover auto-loads a valid timestamp from the clipboard
-- **Global hotkey** (default `⌘⇧E`): press the shortcut while any app is in focus — EpochConverter reads your clipboard and shows a floating panel with the conversion result
+- **Global hotkey** (default `⌘⇧E`): press the shortcut while any app is in focus — T0 reads your clipboard and shows a floating panel with the conversion result
 - **Configurable shortcut**: change the hotkey in Settings without restarting the app
 - **Error panel**: unparseable clipboard content shows a clear error instead of silently failing
 
@@ -24,7 +24,7 @@ Built with Swift + SwiftUI. Zero third-party dependencies. Minimal memory footpr
 
 ## Building
 
-Open `EpochConverter.xcodeproj` in Xcode 15+, select the **EpochConverter** scheme, and press **⌘R**.
+Open `T0.xcodeproj` in Xcode 15+, select the **T0** scheme, and press **⌘R**.
 
 No package dependencies to fetch. Code signing is set to manual / unsigned for local development.
 
