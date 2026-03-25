@@ -15,6 +15,7 @@ struct PopoverRootView: View {
 
             Divider()
 
+
             // Toolbar row
             HStack {
                 Button("Now") {
@@ -46,5 +47,13 @@ struct PopoverRootView: View {
             .padding(.vertical, 8)
         }
         .frame(width: 320)
+        .onAppear {
+            if vm.inputText.isEmpty,
+               let str = ClipboardReader.readString(),
+               case .success = ConversionEngine.parse(str) {
+                vm.inputText = str
+                vm.parse()
+            }
+        }
     }
 }

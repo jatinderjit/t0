@@ -21,9 +21,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         // Popover
         popover = NSPopover()
-        popover.contentSize = NSSize(width: 320, height: 420)
         popover.behavior = .transient
-        popover.contentViewController = NSHostingController(rootView: PopoverRootView())
+        let hostingController = NSHostingController(rootView: PopoverRootView())
+        hostingController.sizingOptions = [.preferredContentSize]
+        popover.contentViewController = hostingController
 
         // Hotkey
         let prefs = UserPreferences.shared
