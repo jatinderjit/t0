@@ -18,8 +18,7 @@ struct LiveClockView: View {
             HStack(spacing: 8) {
                 VStack(alignment: .leading, spacing: 4) {
                     Button {
-                        copy("\(seconds)")
-                        flash(&copiedSeconds)
+                        copySeconds("\(seconds)")
                     } label: {
                         Text(copiedSeconds ? "Copied!" : "\(seconds)")
                             .font(.system(.title2, design: .monospaced).bold())
@@ -30,8 +29,7 @@ struct LiveClockView: View {
                     .help("Click to copy seconds")
 
                     Button {
-                        copy("\(milliseconds)")
-                        flash(&copiedMilliseconds)
+                        copyMilliseconds("\(milliseconds)")
                     } label: {
                         Text(copiedMilliseconds ? "Copied!" : "\(milliseconds) ms")
                             .font(.system(.caption, design: .monospaced))
@@ -48,13 +46,17 @@ struct LiveClockView: View {
         .onReceive(timer) { date in now = date }
     }
 
-    private func copy(_ value: String) {
+    private func copySeconds(_ value: String) {
         NSPasteboard.general.clearContents()
         NSPasteboard.general.setString(value, forType: .string)
+        copiedSeconds = true
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { copiedSeconds = false }
     }
 
-    private func flash(_ state: inout Bool) {
-        state = true
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { state = false }
+    private func copyMilliseconds(_ value: String) {
+        NSPasteboard.general.clearContents()
+        NSPasteboard.general.setString(value, forType: .string)
+        copiedMilliseconds = true
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { copiedMilliseconds = false }
     }
 }
