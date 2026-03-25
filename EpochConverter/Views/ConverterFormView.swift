@@ -16,9 +16,9 @@ final class ConversionViewModel: ObservableObject {
         case .success(let r):
             result = r
             errorMessage = nil
-        case .failure(let msg):
+        case .failure(let err):
             result = nil
-            errorMessage = msg
+            errorMessage = err.message
         }
     }
 
