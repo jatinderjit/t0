@@ -1,0 +1,535 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000001000000000000001A /* EpochConverterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000001B /* EpochConverterApp.swift */; };
+		AA000002000000000000001A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000002000000000000001B /* AppDelegate.swift */; };
+		AA000003000000000000001A /* ConversionResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000003000000000000001B /* ConversionResult.swift */; };
+		AA000004000000000000001A /* ConversionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000004000000000000001B /* ConversionEngine.swift */; };
+		AA000005000000000000001A /* ClipboardReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000005000000000000001B /* ClipboardReader.swift */; };
+		AA000006000000000000001A /* UserPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000006000000000000001B /* UserPreferences.swift */; };
+		AA000007000000000000001A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000007000000000000001B /* SettingsView.swift */; };
+		AA000008000000000000001A /* CopyButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000008000000000000001B /* CopyButton.swift */; };
+		AA000009000000000000001A /* OutputRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000009000000000000001B /* OutputRow.swift */; };
+		AA00000A000000000000001A /* LiveClockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000A000000000000001B /* LiveClockView.swift */; };
+		AA00000B000000000000001A /* ConverterFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000B000000000000001B /* ConverterFormView.swift */; };
+		AA00000C000000000000001A /* PopoverRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000C000000000000001B /* PopoverRootView.swift */; };
+		AA00000D000000000000001A /* FloatingPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000D000000000000001B /* FloatingPanelView.swift */; };
+		AA00000E000000000000001A /* FloatingPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000E000000000000001B /* FloatingPanelController.swift */; };
+		AA00000F000000000000001A /* HotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000F000000000000001B /* HotKeyManager.swift */; };
+		AA000010000000000000001A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA000010000000000000001B /* Assets.xcassets */; };
+		AA000011000000000000001A /* ConversionEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000011000000000000001B /* ConversionEngineTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AA000020000000000000001A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA000030000000000000001A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA000040000000000000001A /* EpochConverter */;
+			remoteInfo = EpochConverter;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AA000001000000000000001B /* EpochConverterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpochConverterApp.swift; sourceTree = "<group>"; };
+		AA000002000000000000001B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AA000003000000000000001B /* ConversionResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionResult.swift; sourceTree = "<group>"; };
+		AA000004000000000000001B /* ConversionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionEngine.swift; sourceTree = "<group>"; };
+		AA000005000000000000001B /* ClipboardReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardReader.swift; sourceTree = "<group>"; };
+		AA000006000000000000001B /* UserPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPreferences.swift; sourceTree = "<group>"; };
+		AA000007000000000000001B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AA000008000000000000001B /* CopyButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CopyButton.swift; sourceTree = "<group>"; };
+		AA000009000000000000001B /* OutputRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutputRow.swift; sourceTree = "<group>"; };
+		AA00000A000000000000001B /* LiveClockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveClockView.swift; sourceTree = "<group>"; };
+		AA00000B000000000000001B /* ConverterFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConverterFormView.swift; sourceTree = "<group>"; };
+		AA00000C000000000000001B /* PopoverRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopoverRootView.swift; sourceTree = "<group>"; };
+		AA00000D000000000000001B /* FloatingPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPanelView.swift; sourceTree = "<group>"; };
+		AA00000E000000000000001B /* FloatingPanelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPanelController.swift; sourceTree = "<group>"; };
+		AA00000F000000000000001B /* HotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyManager.swift; sourceTree = "<group>"; };
+		AA000010000000000000001B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA000011000000000000001B /* ConversionEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionEngineTests.swift; sourceTree = "<group>"; };
+		AA000012000000000000001B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA000013000000000000001B /* EpochConverter.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = EpochConverter.entitlements; sourceTree = "<group>"; };
+		AA000040000000000000001B /* EpochConverter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EpochConverter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000050000000000000001B /* EpochConverterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EpochConverterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA000041000000000000001A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA000051000000000000001A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA000060000000000000001A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA000040000000000000001B /* EpochConverter.app */,
+				AA000050000000000000001B /* EpochConverterTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA000061000000000000001A /* EpochConverter */ = {
+			isa = PBXGroup;
+			children = (
+				AA000062000000000000001A /* App */,
+				AA000063000000000000001A /* Core */,
+				AA000064000000000000001A /* Settings */,
+				AA000065000000000000001A /* Views */,
+				AA000066000000000000001A /* HotKey */,
+				AA000010000000000000001B /* Assets.xcassets */,
+				AA000012000000000000001B /* Info.plist */,
+				AA000013000000000000001B /* EpochConverter.entitlements */,
+			);
+			path = EpochConverter;
+			sourceTree = "<group>";
+		};
+		AA000062000000000000001A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AA000001000000000000001B /* EpochConverterApp.swift */,
+				AA000002000000000000001B /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AA000063000000000000001A /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				AA000003000000000000001B /* ConversionResult.swift */,
+				AA000004000000000000001B /* ConversionEngine.swift */,
+				AA000005000000000000001B /* ClipboardReader.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		AA000064000000000000001A /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AA000006000000000000001B /* UserPreferences.swift */,
+				AA000007000000000000001B /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		AA000065000000000000001A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA000008000000000000001B /* CopyButton.swift */,
+				AA000009000000000000001B /* OutputRow.swift */,
+				AA00000A000000000000001B /* LiveClockView.swift */,
+				AA00000B000000000000001B /* ConverterFormView.swift */,
+				AA00000C000000000000001B /* PopoverRootView.swift */,
+				AA00000D000000000000001B /* FloatingPanelView.swift */,
+				AA00000E000000000000001B /* FloatingPanelController.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA000066000000000000001A /* HotKey */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000F000000000000001B /* HotKeyManager.swift */,
+			);
+			path = HotKey;
+			sourceTree = "<group>";
+		};
+		AA000067000000000000001A /* EpochConverterTests */ = {
+			isa = PBXGroup;
+			children = (
+				AA000011000000000000001B /* ConversionEngineTests.swift */,
+			);
+			path = EpochConverterTests;
+			sourceTree = "<group>";
+		};
+		AA000070000000000000001A /* MainGroup */ = {
+			isa = PBXGroup;
+			children = (
+				AA000061000000000000001A /* EpochConverter */,
+				AA000067000000000000001A /* EpochConverterTests */,
+				AA000060000000000000001A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA000040000000000000001A /* EpochConverter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000080000000000000001A /* Build configuration list for PBXNativeTarget "EpochConverter" */;
+			buildPhases = (
+				AA000042000000000000001A /* Sources */,
+				AA000041000000000000001A /* Frameworks */,
+				AA000043000000000000001A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EpochConverter;
+			productName = EpochConverter;
+			productReference = AA000040000000000000001B /* EpochConverter.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA000050000000000000001A /* EpochConverterTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000090000000000000001A /* Build configuration list for PBXNativeTarget "EpochConverterTests" */;
+			buildPhases = (
+				AA000052000000000000001A /* Sources */,
+				AA000051000000000000001A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA000053000000000000001A /* PBXTargetDependency */,
+			);
+			name = EpochConverterTests;
+			productName = EpochConverterTests;
+			productReference = AA000050000000000000001B /* EpochConverterTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA000030000000000000001A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA000040000000000000001A = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					AA000050000000000000001A = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = AA000040000000000000001A;
+					};
+				};
+			};
+			buildConfigurationList = AA000031000000000000001A /* Build configuration list for PBXProject "EpochConverter" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA000070000000000000001A /* MainGroup */;
+			productRefGroup = AA000060000000000000001A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA000040000000000000001A /* EpochConverter */,
+				AA000050000000000000001A /* EpochConverterTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA000043000000000000001A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000010000000000000001A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA000042000000000000001A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001000000000000001A /* EpochConverterApp.swift in Sources */,
+				AA000002000000000000001A /* AppDelegate.swift in Sources */,
+				AA000003000000000000001A /* ConversionResult.swift in Sources */,
+				AA000004000000000000001A /* ConversionEngine.swift in Sources */,
+				AA000005000000000000001A /* ClipboardReader.swift in Sources */,
+				AA000006000000000000001A /* UserPreferences.swift in Sources */,
+				AA000007000000000000001A /* SettingsView.swift in Sources */,
+				AA000008000000000000001A /* CopyButton.swift in Sources */,
+				AA000009000000000000001A /* OutputRow.swift in Sources */,
+				AA00000A000000000000001A /* LiveClockView.swift in Sources */,
+				AA00000B000000000000001A /* ConverterFormView.swift in Sources */,
+				AA00000C000000000000001A /* PopoverRootView.swift in Sources */,
+				AA00000D000000000000001A /* FloatingPanelView.swift in Sources */,
+				AA00000E000000000000001A /* FloatingPanelController.swift in Sources */,
+				AA00000F000000000000001A /* HotKeyManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA000052000000000000001A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000011000000000000001A /* ConversionEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA000053000000000000001A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA000040000000000000001A /* EpochConverter */;
+			targetProxy = AA000020000000000000001A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AA000031000000000000011A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA000031000000000000012A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		AA000080000000000000011A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = EpochConverter/EpochConverter.entitlements;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGNING_REQUIRED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = EpochConverter/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.epochconverter.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA000080000000000000012A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = EpochConverter/EpochConverter.entitlements;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGNING_REQUIRED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = EpochConverter/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.epochconverter.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AA000090000000000000011A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.epochconverter.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EpochConverter.app/Contents/MacOS/EpochConverter";
+			};
+			name = Debug;
+		};
+		AA000090000000000000012A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.epochconverter.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EpochConverter.app/Contents/MacOS/EpochConverter";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA000031000000000000001A /* Build configuration list for PBXProject "EpochConverter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000031000000000000011A /* Debug */,
+				AA000031000000000000012A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000080000000000000001A /* Build configuration list for PBXNativeTarget "EpochConverter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000080000000000000011A /* Debug */,
+				AA000080000000000000012A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000090000000000000001A /* Build configuration list for PBXNativeTarget "EpochConverterTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000090000000000000011A /* Debug */,
+				AA000090000000000000012A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = AA000030000000000000001A /* Project object */;
+}
