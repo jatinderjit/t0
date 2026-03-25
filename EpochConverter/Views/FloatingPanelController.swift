@@ -1,0 +1,52 @@
+import AppKit
+import SwiftUI
+
+final class FloatingPanelController: NSWindowController {
+    static let shared = FloatingPanelController()
+    private var eventMonitor: Any?
+
+    private init() {
+        let panel = NSPanel(
+            contentRect: NSRect(x: 0, y: 0, width: 360, height: 180),
+            styleMask: [.titled, .nonactivatingPanel, .fullSizeContentView, .hudWindow],
+            backing: .buffered,
+            defer: false
+        )
+        panel.isFloatingPanel = true
+        panel.level = .floating
+        panel.titleVisibility = .hidden
+        panel.titlebarAppearsTransparent = true
+        panel.isMovableByWindowBackground = true
+        panel.collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary]
+        panel.hidesOnDeactivate = false
+        super.init(window: panel)
+    }
+
+    required init?(coder: NSCoder) { fatalError() }
+
+    func present(with result: ConversionResult) {
+        let view = FloatingPanelView(result: result) { [weak self] in self?.dismiss() }
+        window?.contentView = NSHostingView(rootView: view)
+        window?.center()
+        showWindow(nil)
+        installEscapeMonitor()
+    }
+
+    private func installEscapeMonitor() {
+        eventMonitor = NSEvent.addLocalMonitorForEvents(matching: .keyDown) { [weak self] event in
+            if event.keyCode == 53 { // Escape
+                self?.dismiss()
+                return nil
+            }
+            return event
+        }
+    }
+
+    func dismiss() {
+        window?.orderOut(nil)
+        if let m = eventMonitor {
+            NSEvent.removeMonitor(m)
+            eventMonitor = nil
+        }
+    }
+}
