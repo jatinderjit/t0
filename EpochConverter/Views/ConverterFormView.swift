@@ -37,7 +37,7 @@ final class ConversionViewModel: ObservableObject {
 }
 
 struct ConverterFormView: View {
-    @StateObject private var vm = ConversionViewModel()
+    @ObservedObject var vm: ConversionViewModel
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
