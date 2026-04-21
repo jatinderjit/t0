@@ -18,8 +18,7 @@ struct ConversionEngine {
 
     static let localFormatter: DateFormatter = {
         let f = DateFormatter()
-        f.dateStyle = .medium
-        f.timeStyle = .long
+        f.dateFormat = "yyyy-MM-dd HH:mm:ss zzz"
         return f
     }()
 
