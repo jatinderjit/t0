@@ -25,6 +25,8 @@
 		AA000010000000000000001A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA000010000000000000001B /* Assets.xcassets */; };
 		AA000011000000000000001A /* ConversionEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000011000000000000001B /* ConversionEngineTests.swift */; };
 		AA000014000000000000001A /* HotKeyRecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000014000000000000001B /* HotKeyRecorderView.swift */; };
+		AA000015000000000000001A /* DurationParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000015000000000000001B /* DurationParser.swift */; };
+		AA000016000000000000001A /* DurationParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000016000000000000001B /* DurationParserTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -58,6 +60,8 @@
 		AA000012000000000000001B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		AA000013000000000000001B /* T0.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = T0.entitlements; sourceTree = "<group>"; };
 		AA000014000000000000001B /* HotKeyRecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyRecorderView.swift; sourceTree = "<group>"; };
+		AA000015000000000000001B /* DurationParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DurationParser.swift; sourceTree = "<group>"; };
+		AA000016000000000000001B /* DurationParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DurationParserTests.swift; sourceTree = "<group>"; };
 		AA000040000000000000001B /* T0.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = T0.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA000050000000000000001B /* T0Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = T0Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -119,6 +123,7 @@
 				AA000003000000000000001B /* ConversionResult.swift */,
 				AA000004000000000000001B /* ConversionEngine.swift */,
 				AA000005000000000000001B /* ClipboardReader.swift */,
+				AA000015000000000000001B /* DurationParser.swift */,
 			);
 			path = Core;
 			sourceTree = "<group>";
@@ -159,6 +164,7 @@
 			isa = PBXGroup;
 			children = (
 				AA000011000000000000001B /* ConversionEngineTests.swift */,
+				AA000016000000000000001B /* DurationParserTests.swift */,
 			);
 			path = T0Tests;
 			sourceTree = "<group>";
@@ -279,6 +285,7 @@
 				AA00000E000000000000001A /* FloatingPanelController.swift in Sources */,
 				AA00000F000000000000001A /* HotKeyManager.swift in Sources */,
 				AA000014000000000000001A /* HotKeyRecorderView.swift in Sources */,
+				AA000015000000000000001A /* DurationParser.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -287,6 +294,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				AA000011000000000000001A /* ConversionEngineTests.swift in Sources */,
+				AA000016000000000000001A /* DurationParserTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -440,7 +448,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = T0;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 0.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jatinderjit.t0;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -470,7 +478,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = T0;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 0.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jatinderjit.t0;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
