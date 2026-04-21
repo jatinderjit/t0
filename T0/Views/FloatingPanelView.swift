@@ -27,7 +27,7 @@ struct FloatingPanelErrorView: View {
 }
 
 struct FloatingPanelView: View {
-    let result: ConversionResult
+    @ObservedObject var vm: ConversionViewModel
     let onDismiss: () -> Void
 
     var body: some View {
@@ -43,10 +43,8 @@ struct FloatingPanelView: View {
                 .buttonStyle(.plain)
             }
             Divider()
-            OutputRow(label: "UTC", value: result.utcString)
-            OutputRow(label: "Local", value: result.localString)
-            OutputRow(label: "Epoch s", value: String(format: "%.0f", result.epochSeconds))
-            OutputRow(label: "Epoch ms", value: String(format: "%.0f", result.epochMilliseconds))
+            ConverterFormView(vm: vm)
+            Spacer()
         }
         .padding(16)
         .frame(width: 360)

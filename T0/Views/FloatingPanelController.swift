@@ -7,7 +7,7 @@ final class FloatingPanelController: NSWindowController {
 
     private init() {
         let panel = NSPanel(
-            contentRect: NSRect(x: 0, y: 0, width: 360, height: 180),
+            contentRect: NSRect(x: 0, y: 0, width: 360, height: 390),
             styleMask: [.titled, .nonactivatingPanel, .fullSizeContentView, .hudWindow],
             backing: .buffered,
             defer: false
@@ -24,8 +24,11 @@ final class FloatingPanelController: NSWindowController {
 
     required init?(coder: NSCoder) { fatalError() }
 
-    func present(with result: ConversionResult) {
-        let view = FloatingPanelView(result: result) { [weak self] in self?.dismiss() }
+    func present(initialText: String) {
+        let vm = ConversionViewModel()
+        vm.inputText = initialText
+        vm.parse()
+        let view = FloatingPanelView(vm: vm) { [weak self] in self?.dismiss() }
         window?.contentView = NSHostingView(rootView: view)
         window?.center()
         showWindow(nil)

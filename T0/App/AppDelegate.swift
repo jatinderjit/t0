@@ -55,15 +55,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     private func handleHotKey() {
-        guard let str = ClipboardReader.readString() else {
-            FloatingPanelController.shared.presentError("Clipboard is empty")
-            return
-        }
-        switch ConversionEngine.parse(str) {
-        case .success(let result):
-            FloatingPanelController.shared.present(with: result)
-        case .failure(let err):
-            FloatingPanelController.shared.presentError(err.message)
-        }
+        FloatingPanelController.shared.present(initialText: ClipboardReader.readString() ?? "")
     }
 }
