@@ -2,8 +2,11 @@ import Foundation
 
 struct DurationParser {
     // Matches an optional explicit sign, a number, and a unit abbreviation.
-    private static let termPattern =
-        #"([+-])?\s*(\d+(?:\.\d+)?)\s*(milliseconds?|ms|seconds?|secs?|minutes?|mins?|hours?|hrs?|days?|[smhd])"#
+    private static let regex: NSRegularExpression = {
+        let pattern = #"([+-])?\s*(\d+(?:\.\d+)?)\s*(milliseconds?|ms|seconds?|secs?|minutes?|mins?|hours?|hrs?|days?|[smhd])"#
+        // Pattern is a compile-time constant; force-unwrap is safe.
+        return try! NSRegularExpression(pattern: pattern, options: .caseInsensitive)
+    }()
 
     // Returns the total offset in seconds, or nil if the input is empty or invalid.
     //
@@ -25,10 +28,6 @@ struct DurationParser {
             }
         }
         guard !text.isEmpty else { return nil }
-
-        guard let regex = try? NSRegularExpression(pattern: termPattern, options: .caseInsensitive) else {
-            return nil
-        }
 
         let nsText = text as NSString
         let matches = regex.matches(in: text, range: NSRange(location: 0, length: nsText.length))
