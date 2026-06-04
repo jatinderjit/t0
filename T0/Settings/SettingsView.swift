@@ -51,7 +51,9 @@ struct SettingsView: View {
         VStack(spacing: 0) {
             Form {
                 Section {
-                    LabeledContent("Global Hotkey") {
+                    HStack(alignment: .center) {
+                        Text("Global Hotkey")
+                        Spacer()
                         HotKeyRecorderView(prefs: prefs)
                             .frame(width: 180, height: 26)
                     }
