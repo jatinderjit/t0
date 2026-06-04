@@ -16,6 +16,7 @@ Built with Swift + SwiftUI. Zero third-party dependencies. Minimal memory footpr
 - **Paste-on-open**: opening the popover auto-loads a valid timestamp from the clipboard
 - **Global hotkey** (default `⌘⇧E`): press the shortcut while any app is in focus — T0 reads your clipboard and shows a floating panel with the conversion result
 - **Configurable shortcut**: change the hotkey in Settings without restarting the app
+- **Start at login**: optionally launch T0 automatically when you sign in
 - **Error panel**: unparseable clipboard content shows a clear error instead of silently failing
 
 ## Requirements
@@ -49,9 +50,11 @@ Click the clock icon (↻🕐) in the menu bar to open the popover.
 2. Press `⌘⇧E` (or your configured shortcut) from any app
 3. A floating panel appears with the conversion — press `Escape` or click the × to dismiss
 
-### Changing the hotkey
+### Settings
 
 Open Settings (⚙ in the popover) and click the shortcut field. Press any key combination to record it. The new shortcut takes effect immediately.
+
+Use the Start at Login toggle to launch T0 automatically when you sign in.
 
 ## Supported input formats
 
