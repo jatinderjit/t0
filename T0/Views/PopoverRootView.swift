@@ -46,7 +46,7 @@ struct PopoverRootView: View {
             .padding(.horizontal, 12)
             .padding(.vertical, 8)
         }
-        .frame(width: 320)
+        .frame(width: 360)
         .onAppear {
             if vm.inputText.isEmpty,
                let str = ClipboardReader.readString(),
