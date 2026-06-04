@@ -33,9 +33,7 @@ final class LoginItemSettings: ObservableObject {
         switch status {
         case .requiresApproval:
             return "Allow T0 in System Settings to start automatically."
-        case .notFound:
-            return "Start at login is unavailable for this build."
-        case .enabled, .notRegistered:
+        case .enabled, .notRegistered, .notFound:
             return nil
         @unknown default:
             return nil
