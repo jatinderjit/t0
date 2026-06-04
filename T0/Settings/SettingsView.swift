@@ -75,7 +75,7 @@ struct SettingsView: View {
             }
         }
         .formStyle(.grouped)
-        .frame(width: 360, height: 180)
+        .frame(width: 360, height: 260)
         .onAppear {
             loginItemSettings.refresh()
         }
