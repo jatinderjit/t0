@@ -132,10 +132,6 @@ final class HotKeyRecorderNSView: NSView {
         window?.makeFirstResponder(self)
     }
 
-    override func becomeFirstResponder() -> Bool {
-        return super.becomeFirstResponder()
-    }
-
     override func resignFirstResponder() -> Bool {
         isRecording = false
         needsDisplay = true
