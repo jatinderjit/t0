@@ -127,12 +127,12 @@ final class HotKeyRecorderNSView: NSView {
     }
 
     override func mouseDown(with event: NSEvent) {
+        isRecording = true
+        needsDisplay = true
         window?.makeFirstResponder(self)
     }
 
     override func becomeFirstResponder() -> Bool {
-        isRecording = true
-        needsDisplay = true
         return super.becomeFirstResponder()
     }
 
@@ -143,6 +143,8 @@ final class HotKeyRecorderNSView: NSView {
     }
 
     override func keyDown(with event: NSEvent) {
+        guard isRecording else { return }
+
         if event.keyCode == UInt16(kVK_Escape) {
             window?.makeFirstResponder(nil)
             return
