@@ -48,42 +48,43 @@ struct SettingsView: View {
     @StateObject private var loginItemSettings = LoginItemSettings()
 
     var body: some View {
-        Form {
-            Section {
-                LabeledContent("Global Hotkey") {
-                    HotKeyRecorderView(prefs: prefs)
-                        .frame(width: 180, height: 26)
+        VStack(spacing: 0) {
+            Form {
+                Section {
+                    LabeledContent("Global Hotkey") {
+                        HotKeyRecorderView(prefs: prefs)
+                            .frame(width: 180, height: 26)
+                    }
+                } footer: {
+                    Text("Click the shortcut field, then press a new key combination.")
+                        .foregroundStyle(.secondary)
                 }
-            } footer: {
-                Text("Click the shortcut field, then press a new key combination.")
-                    .foregroundStyle(.secondary)
-            }
 
-            Section {
-                Toggle(
-                    "Start at Login",
-                    isOn: Binding(
-                        get: { loginItemSettings.isStartAtLoginEnabled },
-                        set: { loginItemSettings.setStartAtLoginEnabled($0) }
+                Section {
+                    Toggle(
+                        "Start at Login",
+                        isOn: Binding(
+                            get: { loginItemSettings.isStartAtLoginEnabled },
+                            set: { loginItemSettings.setStartAtLoginEnabled($0) }
+                        )
                     )
-                )
-            } footer: {
-                if let statusMessage = loginItemSettings.statusMessage {
-                    Text(statusMessage)
-                        .foregroundStyle(.secondary)
+                } footer: {
+                    if let statusMessage = loginItemSettings.statusMessage {
+                        Text(statusMessage)
+                            .foregroundStyle(.secondary)
+                    }
                 }
             }
+            .formStyle(.grouped)
 
-            Section {
-                LabeledContent("Version") {
-                    Text(versionText)
-                        .foregroundStyle(.secondary)
-                        .textSelection(.enabled)
-                }
-            }
+            Text("Version \(versionText)")
+                .font(.footnote)
+                .foregroundStyle(.tertiary)
+                .frame(maxWidth: .infinity, alignment: .center)
+                .padding(.bottom, 12)
+                .textSelection(.enabled)
         }
-        .formStyle(.grouped)
-        .frame(width: 360, height: 320)
+        .frame(width: 360, height: 300)
         .onAppear {
             loginItemSettings.refresh()
         }
