@@ -84,7 +84,7 @@ struct SettingsView: View {
                 .padding(.bottom, 12)
                 .textSelection(.enabled)
         }
-        .frame(width: 360, height: 300)
+        .frame(width: 360, height: 270)
         .onAppear {
             loginItemSettings.refresh()
         }
